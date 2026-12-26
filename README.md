@@ -1,5 +1,5 @@
 # Career-AI Resume Analyzer
-
+**Live Website:** https://career-ai-web-seven.vercel.app/
 ## Chalane ke steps
 1. Zip extract karo aur folder VS Code mein kholo.
 2. MySQL Workbench mein `server/schema.sql` kholkar run karo.
